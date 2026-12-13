@@ -1,0 +1,6 @@
+git clone https://github.com/Rahimkickz-byte/How-To-Recycle-Plastic-Bottles.git
+cd How-To-Recycle-Plastic-Bottles
+cp /path/to/From_recycled_PET_bottles_to_green_decorative_tile.docx ./
+git add From_recycled_PET_bottles_to_green_decorative_tile.docx
+git commit -m "Add recycled PET bottles to green decorative tiles guide"
+git push
